@@ -1,0 +1,137 @@
+D550	Переключатель света	Light switch			ix;ix;ix;ix;ie3
+D563	Наработка дальнего света	High beam hours	ч	h	in1
+D55B	Наработка ближнего света	Low beam hours	ч	h	in1
+D55D	Наработка габаритов	Parking light hours	ч	h	in1
+D568	Наработка противотуманных фар	Fog light hours	ч	h	in1
+D56A	Наработка задних туманок	Rear fog hours	ч	h	in1
+D533	Наработка поворотников: лев., прав.	Indicator hours: left, right	ч	h	in1;in1
+D562	Наработка стоп-сигналов	Brake light hours	ч	h	in1
+D561	Наработка экстренных стоп-сигналов	Brake force display hours	ч	h	in1
+D56C	Наработка фонарей заднего хода	Reversing light hours	ч	h	in1
+D566	Наработка приводов фар: лев., прав.	Headlight driver hours: left, right	ч	h	in1;in1
+D537	Дневные огни заблокированы	Daytime lights blocked			cb
+D573	Дневные огни включены в настройках	Daytime lights set on			ib
+D559	Подсветка поворота включена в настройках	Cornering light set on			ib
+D555	Ассистент дальнего, проводка до дома (с), приветствие	High beam assistant, home lights (s), welcome			ib;in1;ib
+D55E	Поворотник касанием, мигание при открытии и закрытии	One-touch blinks, flash on unlock and lock			in1;ib;ib
+D575	Аварийная сигнализация	Hazard lights			ib
+D552	Кнопка аварийной сигнализации	Hazard button			ib
+D53D	Подсветка кнопки аварийной сигнализации	Hazard button light			ib
+D58B	Кнопка противотуманных фар	Fog light button			ib
+D58C	Кнопка задних туманок	Rear fog button			ib
+D539	Индикатор автоматического света	Automatic light indicator			ib
+D594	Сигнал рычага поворотников	Indicator stalk signal			cn1
+D586	Рычаг, запасная линия	Stalk, backup line			cn1
+D577	Педаль тормоза: выключатель, контрольный	Brake pedal: switch, test switch			ib;ib
+D540	Задний ход	Reverse gear			ib
+D551	Вход заднего хода	Reverse gear input			ib
+D5E6	Режим головного света	Headlight driving mode			cn1
+D558	Положение фар: лев. гор., верт., прав. гор., верт.	Headlight position: left hor., vert., right hor., vert.	°	°	in1;in1;in1;in1
+D531	Питание приводов фар: лев., прав.	Headlight drivers powered: left, right			cb;cb
+D547	Калибровка фар: поворот, высота	Headlight reference run: swivel, level			cn1;cn1
+D541	Фары в исходном положении	Headlights in base position			ib
+D548	Шаги калибровки высоты фар	Level reference run steps			in1
+D54F	Колёсико корректора фар	Level control wheel			in1
+D55F	Корректор: макс., мин., лев., прав.	Level control: max, min, left, right	°	°	in1;in1;in1;in1
+D57E	Корректор: нет, ручной, авто, динамический	Level control: none, manual, auto, dynamic			cb;cb;cb;cb
+D58A	Колёсико корректора: макс., мин.	Level control wheel: max, min			ib;ib
+D54D	Датчики высоты: перед, зад	Height sensors: front, rear	мм	mm	in1;in1
+D5E5	Кодировка приводов фар: лев., прав.	Headlight driver coding: left, right			hn1;hn1
+D54C	Свет в салоне: кнопка, выключен совсем	Interior light: button, always off			ib;ib
+D57C	Свет в салоне спереди	Interior light, front	%	%	ib;in1
+D57B	Свет в салоне сзади	Interior light, rear	%	%	ib;in1
+D54B	Кнопка света сзади	Rear interior light button			ib
+D57F	Питание потребителей, осталось (с)	Consumer supply, time left (s)			ib;in0.1
+D554	Подсветка кнопок	Switch lighting	%	%	in1
+D557	Колёсико яркости подсветки	Dimmer wheel			in1
+DB11	Яркость подсветки 58g	Dimming, terminal 58g	%	%	in1
+DAAB	Скорость	Speed	км/ч	km/h	in1
+DAD1	Напряжение, клемма 15	Voltage, terminal 15	В	V	in0.1
+DADE	Напряжение, клемма 30F A	Voltage, terminal 30F A	В	V	in0.1
+DADF	Напряжение, клемма 30F B	Voltage, terminal 30F B	В	V	in0.1
+DAE0	Напряжение, клемма 30F MSA	Voltage, terminal 30F MSA	В	V	in0.1
+DAFD	Клемма R	Terminal R			ib
+DAFE	Клемма 15	Terminal 15			ib
+DB10	Клемма 50 (стартер)	Terminal 50 (starter)			ib
+DA79	Дверь водителя, датчик	Driver door contact			ie2
+DA77	Дверь пассажира, датчик	Passenger door contact			ie2
+DA7A	Дверь за водителем, датчик	Door behind driver, contact			ie2
+DA78	Дверь за пассажиром, датчик	Door behind passenger, contact			ie2
+DA73	Дверь водителя, в сеть	Driver door, sent			ie1
+DA74	Дверь пассажира, в сеть	Passenger door, sent			ie1
+DA75	Дверь за водителем, в сеть	Door behind driver, sent			ie1
+DA76	Дверь за пассажиром, в сеть	Door behind passenger, sent			ie1
+DAA6	Дверь водителя, из сети	Driver door, received			ce1
+DAA4	Дверь пассажира, из сети	Passenger door, received			ce1
+DAA5	Дверь за водителем, из сети	Door behind driver, received			ce1
+DAA3	Дверь за пассажиром, из сети	Door behind passenger, received			ce1
+DA9A	Замок водителя: положение	Driver lock position			ix;ix;ix;ix;in1
+DA9B	Замок водителя: датчики	Driver lock sensors			in1;in1
+D170	Стекло водителя обучено	Driver window initialised			cb
+D171	Стекло пассажира обучено	Passenger window initialised			cb
+D176	Стекло водителя открыто	Driver window open			cb
+D1A3	Стекло пассажира открыто	Passenger window open			cb
+D19A	Стекло водителя закрыто	Driver window closed			cb
+D1A0	Стекло пассажира закрыто	Passenger window closed			cb
+D19B	Стекло водителя опускается	Driver window opening			cb
+D19C	Стекло водителя поднимается	Driver window closing			cb
+D1A1	Стекло пассажира опускается	Passenger window opening			cb
+D1A2	Стекло пассажира поднимается	Passenger window closing			cb
+D19D	Обучение стекла водителя	Driver window learning			cb
+D179	Обучение стекла пассажира	Passenger window learning			cb
+D18E	Стекло водителя: ход, положение	Driver window: travel, position			in1;in1
+D181	Стекло пассажира: ход, положение	Passenger window: travel, position			in1;in1
+D188	Кнопки стёкол у водителя	Driver window switches			cb;cb;cb;cb;cn1;cb;cb;cb;cb;cn1;cb;cb;cb;cb;cn1;cb;cb;cb;cb;cn1
+D1C2	Кнопка всех стёкол	All windows switch			cn1
+D1C4	Кнопка заднего стекла кабриолета	Convertible rear window switch			cn1
+D18C	Кнопка детской блокировки	Child lock button			ib
+D18F	Приспускание стекла	Window short stroke			cb
+D1A4	Напряжение стеклоподъёмников A	Window supply voltage A	В	V	in0.1
+D1A5	Напряжение стеклоподъёмников B	Window supply voltage B	В	V	in0.1
+D30B	Кнопка задней шторки	Rear blind button			cn1
+D320	Затемнение зеркал: вкл., %, осталось (мс)	Mirror dimming: on, %, time left (ms)	%	%	ib;in1;in10
+D334	Затемнение салонного зеркала	Interior mirror dimming	%	%	in1
+D33C	Зеркала с затемнением	Dimming mirrors fitted			ib
+D321	Защита зеркал от перегрева	Mirror overheating protection			ib
+D322	Зеркало пассажира движется	Passenger mirror moving			ib;ib;ib;ib;in1
+D327	Зеркало водителя движется	Driver mirror moving			ib;ib;ib;ib;in1
+D328	Зеркало водителя: гор., верт.	Driver mirror: hor., vert.			in1;in1
+D333	Зеркало пассажира: гор., верт.	Passenger mirror: hor., vert.			in1;in1
+D324	Зеркала: к бордюру, сложены, складываются	Mirrors: kerb position, folded, can fold			ib;ib;ib
+D332	Складывание зеркал есть	Folding mirrors fitted			ib
+D329	Зеркала на шине LIN	LIN mirrors			ib
+D32B	Зеркала с памятью	Memory mirrors			ib
+D32D	Обогрев зеркал	Mirror heating	%	%	ib;in1
+D32E	Обогрев зеркал есть	Heated mirrors fitted			ib
+D331	Кнопки зеркал	Mirror switches			ib;ib;ib;ib;ib;ib;in1
+D347	Индикаторы в зеркалах: лев., прав.	Mirror indicators: left, right			cn1;cn1
+D369	Кнопка контроля полос	Lane change warning button			cb
+D36A	Индикатор контроля полос	Lane change warning indicator			cn1
+D389	Кнопка ночного видения	Night vision button			cb
+D39A	Кнопка контроля разметки	Lane departure button			cb
+D39B	Индикатор контроля разметки	Lane departure indicator			cn1
+DA0D	Кнопка проекции на стекло	Head-up display button			cb
+DBEA	Кнопка контроля дистанции	Distance warning button			cb
+DBEB	Индикатор контроля дистанции	Distance warning indicator			cn1
+D5BA	Кнопки памяти сиденья водителя	Driver seat memory buttons			cb;cb;cb;cb
+D5BB	Кнопки памяти сиденья пассажира	Passenger seat memory buttons			cb;cb;cb
+D5BE	Панель памяти сидений	Seat memory panel fitted			cb
+DD40	Кнопка массажа водителя	Driver massage button			cb
+DD41	Индикаторы массажа водителя	Driver massage indicators			cb;cb;cb
+DD42	Кнопка массажа пассажира	Passenger massage button			cb
+DD43	Индикаторы массажа пассажира	Passenger massage indicators			cb;cb;cb
+DC83	Системы помощи: настройки	Assistance systems: settings			cn1;cb;cn1;cb;cb;cb;cb;cb;cb;cb;cb;cb;cb;cb;cb;cb;cb
+DC84	Кнопка систем помощи	Assistance systems button			cb
+DC85	Индикатор систем помощи	Assistance systems indicator			cn1
+4910	Системы помощи: статистика	Assistance systems: statistics	ч	h	hn0.166667;hn1;hn1;hn1;cn1;cn1;hn1;hn1;hn1;hn1;hn1
+D07F	Электропривод руля есть	Electric steering column fitted			ib
+D072	Привод руля: моторы	Steering column motors	А	A	cn1;cn1;cn1;cn1;cn1;cn1
+D07B	Привод руля: состояние	Steering column state			in1
+D08A	Привод руля: внутреннее состояние	Steering column internal state			cn1
+D086	Привод руля: напряжение	Steering column voltage	В	V	in0.1
+D087	Привод руля: статистика	Steering column statistics	с	s	cn1;in1;in1;in1;in1;in1;in1;in1;in1;in1
+D088	Привод руля: калибровка	Steering column calibration			cb;cb;cb;cb
+D089	Привод руля: положение	Steering column position			hn1;hn1;cb;cb;cb;cb;cb;cb;cb;cb
+D096	Модуль SMO: защита от частых нажатий	SMO module: overuse protection count			cn1
+D097	Модуль SMO: защита от помех	SMO module: interference count			cn1
+D098	Модуль SMO: тип машины	SMO module: car type			cn1

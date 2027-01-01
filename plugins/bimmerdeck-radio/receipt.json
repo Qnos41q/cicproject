@@ -1,0 +1,9 @@
+{
+  "id": "bimmerdeck-radio",
+  "files": {
+    "radio.so": "8d3b7f5949e51b4126d583b5fd3bc709edfdd8672958b939c99e7f61c5d35ef5",
+    "plugin.ini": "5cd64576cb62813072eca9b1f03ae499f5824f0e592261b9f35efb2486f5aa12",
+    "NOTICE.txt": "f6f56b6607ac2be3bd13236bb6693f11d529e83f21a08af89fc1bba70fce14d6"
+  },
+  "validation": "host/build only; no vehicle validation"
+}
